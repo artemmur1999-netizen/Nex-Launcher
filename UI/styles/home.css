@@ -1,0 +1,130 @@
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    box-sizing: border-box;
+
+    background: url("../icons/homebg.jpg") center / cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    padding: 40px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+    width: 250px;
+    padding: 25px;
+
+    box-sizing: border-box;
+    background: color-mix(in srgb, var(--system), transparent 10%);
+    border-radius: 15px;
+    color: white;
+}
+
+.game-info {
+    color: var(--light);
+    text-align: center;
+}
+
+.game-info h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.game-info p {
+    margin-bottom: 0;
+}
+
+#loader, #version {
+    width: 150px;
+    height: 40px;
+    padding: 0 10px;
+
+    color: var(--light);
+    background: var(--system);
+    border: 1px solid gray;
+    border-radius: 8px;
+
+    font-size: 16px;
+    cursor: pointer;
+    color: white;
+}
+
+#loader option, #version option {
+    background: var(--system);
+    color: var(--system-text);
+}
+
+.play-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+}
+
+#play {
+    width: 150px;
+    height: 55px;
+
+    font-size: 24px;
+    background: var(--green);
+    color: var(--light);
+
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#play:hover {
+    filter: brightness(1.15);
+}
+
+#play:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+#status {
+    color: var(--light);
+    font-size: 14px;
+}
+
+.content {
+    background: transparent;
+    color: white;
+}
+
+.game-info {
+    background: transparent;
+    color: white;
+}
+
+.game-info h1,
+.game-info p {
+    background: transparent;
+    color: white;
+}
+
+.play-section {
+    background: transparent;
+    color: white;
+}
+
+#status {
+    background: transparent;
+    color: white;
+}
+
+#loader *{
+    color: white;
+}

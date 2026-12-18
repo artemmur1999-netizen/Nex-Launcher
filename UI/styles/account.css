@@ -1,0 +1,52 @@
+main{
+    width: 50%;
+    height: 75%;
+    max-width: 500px;
+    max-height: 1300px;
+    border: 1px solid gray;
+    border-radius: 25px;
+    background: color-mix(in srgb, var(--system), var(--system-text) 3.5%);
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+main div{
+    background: transparent;
+    width: 85%;
+    height: 40px;
+    display: flex;
+}
+
+main{
+    gap: 10px;
+}
+
+input{
+    height: 100%;
+    flex: 1;
+    font-size: large;
+}
+
+button{
+    width: 75px;
+    margin-left: 10px;
+    background: var(--blue);
+    border: 1px solid white;
+    color: white;
+}
+
+p{
+    background: transparent;
+    font-size: xx-large;
+}

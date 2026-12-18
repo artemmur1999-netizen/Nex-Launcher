@@ -1,0 +1,50 @@
+:root{
+    --light: white;
+    --dark: rgb(25, 25, 25);
+    --blue: rgb(68, 124, 255);
+    --green: rgb(0, 155, 0);
+    --system: var(--light);
+    --system-text: var(--dark);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root{
+        --system: var(--dark);
+        --system-text: var(--light);
+    }
+}
+
+:root{
+    --system: var(--dark);
+    --system-text: var(--light);
+}
+
+*{
+    color: var(--system-text);
+    background: var(--system);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0px;
+}
+
+button{
+    border: 1px solid gray;
+    border-radius: 7.5px;
+}
+
+input{
+    border: 1px solid gray;
+    border-radius: 7.5px;
+}
+
+*{
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+button:hover{
+    opacity: 75%;
+}

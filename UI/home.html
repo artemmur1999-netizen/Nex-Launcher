@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="eel.js"></script>
+    <script src="scripts/home.js" defer></script>
+
+    <link rel="stylesheet" href="styles/theme.css">
+    <link rel="stylesheet" href="styles/home.css">
+
+    <title>NexLauncher</title>
+</head>
+<body>
+    <main class="content">
+        <section class="game-info">
+            <h1>Minecraft</h1>
+            <p>Ready to explore?</p>
+        </section>
+
+        <section class="play-section">
+            <select id="loader">
+                <option value="vanilla">Vanilla</option>
+                <option value="forge">Forge</option>
+                <option value="fabric">Fabric</option>
+            </select>
+
+            <select id="version">
+                <option value="">Loading versions...</option>
+            </select>
+
+            <button id="play">Play</button>
+
+            <span id="status">Ready to play</span>
+        </section>
+    </main>
+</body>
+</html>
